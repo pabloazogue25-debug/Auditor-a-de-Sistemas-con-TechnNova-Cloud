@@ -12,7 +12,6 @@
 
     <!-- Data Center: Región Sur (Madrid) -->
     <centro_datos ubicacion="Madrid" zona="eu-sur-1">
-
         <servidor id="srv-web-01" rack="A1" estado="activo">
             <hardware>
                 <cpu nucleos="16" arquitectura="x86_64">Intel Xeon Gold</cpu>
